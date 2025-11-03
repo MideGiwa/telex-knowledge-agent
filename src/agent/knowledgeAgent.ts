@@ -36,8 +36,8 @@ export class KnowledgeAgent {
         4. Acknowledge Limitations: If you don't know something, say so politely.
       `,
       model: {
-        provider: 'openai',
-        name: 'gpt-4-turbo-preview',
+        provider: 'google',
+        name: 'gemini-1.5-pro',
       },
     });
 

@@ -26,7 +26,7 @@ export function createMastraAgent(config: AgentConfig): Agent {
   // Mastra supports magic string format: 'provider/model-name'
   const modelString = config.model
     ? `${config.model.provider}/${config.model.name}`
-    : 'openai/gpt-4';
+    : 'google/gemini-1.5-pro';
 
   const agent = new Agent({
     name: config.name,
